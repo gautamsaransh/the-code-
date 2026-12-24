@@ -70,7 +70,6 @@ def quiz():
     print(f"\nYour score: {score} / {len(questions)}")
 
 
-# ---------------- MAIN MENU (repeats until you choose 0) ----------------
 while True:
     print("\n===== PHISHING AWARENESS =====")
     print("1. Tips to spot phishing")
